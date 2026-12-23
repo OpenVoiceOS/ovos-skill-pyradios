@@ -10,7 +10,7 @@ from pyradios import RadioBrowser
 from dead_simple_cache import SimpleCache
 from rapidfuzz.distance import DamerauLevenshtein
 
-from version import VERSION_MAJOR
+from ovos_skill_pyradios.version import VERSION_MAJOR
 
 
 KEYWORD_SAMPLES = {
@@ -37,11 +37,9 @@ RELATIVE_CACHE_PATH = os.path.join("cache", "pyradios")
 
 class PyradiosSkill(OVOSCommonPlaybackSkill):
     def __init__(self, *args, **kwargs):
-        log_deprecation("ovos-skill-pyradios is deprecated and will be replaced "
-                         "by ovos-media-provider-pyradios once the OCP pipeline's "
-                         "MediaProvider dispatch becomes the default search path "
-                         "— install that MediaProvider plugin instead",
-                         deprecation_version=f"{VERSION_MAJOR + 1}.0.0")
+        log_deprecation("ovos-skill-pyradios is deprecated, install "
+                        "ovos-media-provider-pyradios instead",
+                        deprecation_version=f"{VERSION_MAJOR + 1}.0.0")
         super().__init__(
             supported_media = [MediaType.RADIO],
             skill_icon=os.path.join(
