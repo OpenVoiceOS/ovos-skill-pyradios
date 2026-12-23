@@ -1,18 +1,15 @@
-> # ⚠️ REPLACED
+> # ⚠️ DEPRECATED
 >
-> This skill is replaced by the
+> The successor of this skill is the
 > [`ovos-media-provider-pyradios`](https://github.com/OpenVoiceOS/ovos-media-provider-pyradios)
-> plugin. Install the plugin and remove this skill:
->
-> ```bash
-> pip install ovos-media-provider-pyradios
-> pip uninstall ovos-skill-pyradios
-> ```
->
-> The plugin needs
+> plugin ([PyPI](https://pypi.org/project/ovos-media-provider-pyradios/)).
 > [`ovos-ocp-pipeline-plugin`](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin)
-> 1.3.0a1 or later, which loads it without configuration.
+> 1.3.0a1 or later loads it without configuration.
 > [How media providers work](https://github.com/OpenVoiceOS/ovos-media/blob/dev/docs/media-providers.md)
+>
+> This skill still gives the better result for this request:
+>
+> - "play tsf jazz radio"
 
 # <img src='./res/radio-tuner.svg' card_color='#40DBB0' width='50' height='50' style='vertical-align:bottom'/> Pyradios
 

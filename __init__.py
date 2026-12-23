@@ -37,8 +37,8 @@ RELATIVE_CACHE_PATH = os.path.join("cache", "pyradios")
 
 class PyradiosSkill(OVOSCommonPlaybackSkill):
     def __init__(self, *args, **kwargs):
-        log_deprecation("ovos-skill-pyradios is deprecated, install "
-                        "ovos-media-provider-pyradios instead",
+        log_deprecation("ovos-skill-pyradios is deprecated, its successor is "
+                        "ovos-media-provider-pyradios",
                         deprecation_version=f"{VERSION_MAJOR + 1}.0.0")
         super().__init__(
             supported_media = [MediaType.RADIO],
