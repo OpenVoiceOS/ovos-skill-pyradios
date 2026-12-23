@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7a1](https://github.com/OpenVoiceOS/ovos-skill-pyradios/tree/0.1.7a1) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-pyradios/compare/0.1.6a8...0.1.7a1)
+
+**Merged pull requests:**
+
+- fix: load the installed skill [\#35](https://github.com/OpenVoiceOS/ovos-skill-pyradios/pull/35) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.6a8](https://github.com/OpenVoiceOS/ovos-skill-pyradios/tree/0.1.6a8) (2026-09-02)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-pyradios/compare/0.1.6a7...0.1.6a8)
